@@ -7,7 +7,7 @@
 
   由台灣一位大學生獨立開發，以我的貓「楠楠」命名 🐾
 
-  [官方網站](https://notes.nannancat.tw) · [隱私權政策](https://notes.nannancat.tw/privacy) · [Discord 社群](https://discord.gg/wC5n3p8n)
+  [**📲 App Store 下載**](https://apps.apple.com/us/app/%E6%A5%A0%E6%A5%A0%E7%AD%86%E8%A8%98/id6809130581) · [官方網站](https://notes.nannancat.tw) · [更新日誌](https://notes.nannancat.tw/changelog) · [隱私權政策](https://notes.nannancat.tw/privacy) · [Discord 社群](https://discord.gg/wC5n3p8n)
 </div>
 
 ---
@@ -38,6 +38,12 @@
 ## 支援語言
 
 繁體中文・English・日本語・한국어
+
+## 系統需求
+
+iPhone 或 iPad，iOS / iPadOS 18.0 以上。
+
+> **之後的系統需求異動：** iOS / iPadOS 18 的支援將於 **2027 年 1 月 1 日 00:00** 起終止，屆時最低系統需求將提高為 **iOS / iPadOS 26 以上**——App 由一人獨立開發維護，每個系統版本的支援週期訂為 1.5 年。詳見[官方網站](https://notes.nannancat.tw)。
 
 ## 螢幕截圖
 
