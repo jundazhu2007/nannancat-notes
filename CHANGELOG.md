@@ -1,0 +1,45 @@
+# 更新日誌 Changelog
+
+完整四語版本請見官方網站 [更新日誌](https://notes.nannancat.tw/changelog)。
+Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.nannancat.tw/changelog).
+
+## 1.2 — 2026-09-19
+
+### 新功能 / What's new
+- 任何動作都能復原／重做：套索移動、文字框、貼紙、便利貼、膠帶、照片、新增／刪除／複製頁面……不再只限於手寫筆跡。
+  - Undo and redo now cover every action: lasso moves, text boxes, stickers, sticky notes, tape, photos, adding/deleting/duplicating pages — not just handwriting.
+- 滑動換頁全新手感：拖曳時看得到下一頁、快甩即翻頁、灰色邊緣也能滑；底部頁碼列改為左下角小標籤，書寫空間更大。
+  - Page turning feels new: see the next page as you drag, flick to turn, swipe from the grey margin too; the bottom page bar is now a small corner label, giving you more room to write.
+- 「新增頁面」選單：可插入在目前頁之前／之後／最後一頁，每一頁可選不同紙張範本，也能從影像、掃描文件、拍照或匯入 PDF／圖片新增頁面。
+  - New "Add Page" menu: insert before/after the current page or at the end, pick a different paper template per page, or add pages from an image, a document scan, the camera, or an imported PDF/image.
+- 新增「鉛筆」筆型。
+  - New Pencil pen style.
+- iPad 導覽列與工具列合併為更精簡的兩列，分頁列獨立顯示。
+  - On iPad, the navigation bar and tool row are merged into two compact rows, with the tabs on their own row.
+
+### 修正 / Fixes
+- 修正用細筆寫字、放開後筆跡變粗的問題。
+  - Fixed thin handwriting turning thicker the moment you lift the pen.
+- 修正 iPad 上復原／重做按鈕一直是灰色的問題。
+  - Fixed the Undo/Redo buttons staying greyed out on iPad.
+- 修正拖曳照片角落調整大小或旋轉時照片亂跳的問題。
+  - Fixed photos jumping around while resizing from a corner or rotating.
+- 修正 iPhone 上新增頁面、匯出、錄音、AI 助手按鈕被系統收進選單後消失的問題。
+  - Fixed the Add Page, Export, Recording and AI buttons disappearing into an overflow menu on iPhone.
+- 修正從頁面清單刪除前面的頁面時畫面跳到其他頁的問題。
+  - Fixed the editor jumping to a different page after deleting an earlier page from the page list.
+- 修正深色模式下匯出 PDF 與縮圖裡螢光筆顏色反白的問題。
+  - Fixed highlighter colours appearing inverted in exported PDFs and thumbnails in Dark Mode.
+- 其他多項穩定性、記憶體與效能改善。
+  - Many other stability, memory and performance improvements.
+
+## 1.1 — 2026-09-17
+
+- 手寫筆跡在放大畫面時更清晰銳利。 / Handwriting stays crisp when zoomed in.
+- 修正 iPadOS 18 上匯入 PDF／PowerPoint／Excel／Word 時檔案選擇視窗有時不會出現、PDF 匯入有時失敗。 / Fixed the file picker sometimes not appearing and PDF import sometimes failing on iPadOS 18.
+- 修正筆跡畫在畫面頂端會透到工具列底下、切換聚焦模式時短暫跑版。 / Fixed ink showing through the toolbar and a glitch when toggling Focus Mode.
+- 縮放最大倍率 6x → 10x。 / Maximum pinch-zoom raised from 6x to 10x.
+
+## 1.0 — 2026-09-07
+
+- 楠楠筆記正式上線。 / First release.

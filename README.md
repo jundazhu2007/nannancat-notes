@@ -7,7 +7,7 @@
 
   由台灣一位大學生獨立開發，以我的貓「楠楠」命名 🐾
 
-  [**📲 App Store 下載**](https://apps.apple.com/us/app/%E6%A5%A0%E6%A5%A0%E7%AD%86%E8%A8%98/id6809130581) · [官方網站](https://notes.nannancat.tw) · [更新日誌](https://notes.nannancat.tw/changelog) · [隱私權政策](https://notes.nannancat.tw/privacy) · [Discord 社群](https://discord.gg/wC5n3p8n)
+  [**📲 App Store 下載**](https://apps.apple.com/us/app/%E6%A5%A0%E6%A5%A0%E7%AD%86%E8%A8%98/id6809130581) · [官方網站](https://notes.nannancat.tw) · [更新日誌](CHANGELOG.md) · [隱私權政策](https://notes.nannancat.tw/privacy) · [Discord 社群](https://discord.gg/wC5n3p8n)
 </div>
 
 ---
