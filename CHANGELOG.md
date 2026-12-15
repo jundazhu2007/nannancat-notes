@@ -3,6 +3,22 @@
 完整四語版本請見官方網站 [更新日誌](https://notes.nannancat.tw/changelog)。
 Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.nannancat.tw/changelog).
 
+## 1.3 — 2026-12-08
+
+### 重要預告 / Heads-up
+- 【重要預告】1.3 是最後一個支援 iOS / iPadOS 18 的版本。下一個版本起，最低系統需求將提高；仍在 iOS 18 的裝置可繼續使用 1.3，不會受影響。
+  - Version 1.3 is the last release that supports iOS / iPadOS 18. The minimum system requirement will be raised from the next version; devices still on iOS 18 can keep using 1.3 and are not affected.
+
+### 修正 / Fixes
+- 修正筆記本改名後，「檔案」App 裡仍殘留舊檔名 PDF 的問題。
+  - Fixed stale PDFs with the old name remaining in the Files app after renaming a notebook.
+- 修正透過雲端硬碟／檔案同步時，巢狀資料夾被攤平到最上層的問題。
+  - Fixed nested folders being flattened to the top level when syncing through a cloud drive / file sync.
+- 修正「檢視」模式下用 Apple Pencil 仍會觸發套索選取的問題。
+  - Fixed Apple Pencil still triggering lasso selection in View mode.
+- 其他穩定性改善。
+  - Other stability improvements.
+
 ## 1.2 — 2026-09-19
 
 ### 新功能 / What's new
