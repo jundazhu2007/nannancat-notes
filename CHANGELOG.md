@@ -3,6 +3,29 @@
 完整四語版本請見官方網站 [更新日誌](https://notes.nannancat.tw/changelog)。
 Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.nannancat.tw/changelog).
 
+## 26.12.1
+
+版本號改為「年.月.流水號」。最低系統需求提高為 iOS / iPadOS 26.7.4。
+Version numbers now follow year.month.build. The minimum system requirement is iOS / iPadOS 26.7.4.
+
+### 新功能 / What's new
+- 新增「支持楠楠筆記」：可選的單次贊助（飲料／點心／午餐三檔），不會解鎖任何功能。
+  - New "Support NanNan Notes": an optional one-time tip (a drink, a snack or a lunch). It unlocks nothing.
+- 支援 iOS 27.3 的新版 Siri：可用語音新增、搜尋、開啟筆記並追加內容。
+  - Support for the new Siri in iOS 27.3: create, search and open notes, and append text, by voice.
+- 支援 iPhone Duo 版面。
+  - Layouts for iPhone Duo.
+- 設定頁改版。
+  - A refreshed Settings page.
+
+### 修正 / Fixes
+- 修正放大到很高倍率時筆跡與紙張線條變模糊的問題。
+  - Fixed ink and paper lines turning blurry at high zoom.
+- 修正錄音回放時，頁面上原有的筆跡會先消失的問題。
+  - Fixed recording playback hiding the ink already on the page.
+- 修正透過 WebDAV／雲端硬碟同步時，已刪除的筆記本又被還原的問題。
+  - Fixed deleted notebooks coming back when syncing through WebDAV / a cloud drive.
+
 ## 1.3 — 2026-12-08
 
 ### 重要預告 / Heads-up
