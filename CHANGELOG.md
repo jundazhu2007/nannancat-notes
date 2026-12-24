@@ -17,6 +17,10 @@ Version numbers now follow year.month.build. The minimum system requirement is i
   - Layouts for iPhone Duo.
 - 設定頁改版。
   - A refreshed Settings page.
+- 80 款外觀主題、75 款 App 圖示（貓與筆）、840 張手繪貼紙（28 組）。
+  - 80 themes, 75 app icons (cats and pens) and 840 hand-drawn stickers (28 packs).
+- 近 300 款紙張範本，新增「範本庫」與 36 款季節插畫範本。
+  - Nearly 300 paper templates, a new Template Library and 36 illustrated seasonal templates.
 
 ### 修正 / Fixes
 - 修正放大到很高倍率時筆跡與紙張線條變模糊的問題。
