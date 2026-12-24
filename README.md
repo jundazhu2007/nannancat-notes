@@ -50,8 +50,10 @@ iPhone 或 iPad（含 iPhone Duo 版面），**iOS / iPadOS 26.7.4 以上**（26
 ## 螢幕截圖
 
 <p align="center">
-  <img src="assets/screenshot-ipad-library.png" width="45%" alt="iPad 文件庫畫面" />
+  <img src="assets/screenshot-ipad-library.png" width="30%" alt="iPad 文件庫畫面" />
+  <img src="assets/screenshot-iphone-home.png" width="20%" alt="iPhone 首頁" />
   <img src="assets/screenshot-iphone-editor.png" width="20%" alt="iPhone 編輯畫面" />
+  <img src="assets/screenshot-iphone-themes.png" width="20%" alt="iPhone 主題色" />
 </p>
 
 ## 聯絡方式
