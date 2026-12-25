@@ -54,10 +54,12 @@ iPhone 或 iPad（含 iPhone Duo 版面），**iOS / iPadOS 26.7.4 以上**（26
 ### iPad
 
 <p align="center">
-  <img src="assets/screenshot-ipad-home.png" width="24%" alt="iPad 首頁" />
-  <img src="assets/screenshot-ipad-editor.png" width="24%" alt="iPad 編輯畫面" />
-  <img src="assets/screenshot-ipad-themes.png" width="24%" alt="iPad 主題色" />
-  <img src="assets/screenshot-ipad-schedule.png" width="24%" alt="iPad 我的課表" />
+  <img src="assets/screenshot-ipad-home.jpg" width="49%" alt="iPad 首頁" />
+  <img src="assets/screenshot-ipad-editor.jpg" width="49%" alt="iPad 編輯畫面" />
+</p>
+<p align="center">
+  <img src="assets/screenshot-ipad-themes.jpg" width="49%" alt="iPad 主題色" />
+  <img src="assets/screenshot-ipad-schedule.jpg" width="49%" alt="iPad 我的課表" />
 </p>
 
 ### iPhone
