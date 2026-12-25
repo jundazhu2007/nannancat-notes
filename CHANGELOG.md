@@ -37,12 +37,24 @@ Version numbers now follow year.month.build. The minimum system requirement is i
   - Nearly 300 paper templates, a new Template Library and 36 illustrated seasonal templates.
 
 ### 已修復的問題 / Fixed issues
-- 修正放大到很高倍率時筆跡與紙張線條變模糊的問題。
-  - Fixed ink and paper lines turning blurry at high zoom.
-- 修正錄音回放時，頁面上原有的筆跡會先消失的問題。
-  - Fixed recording playback hiding the ink already on the page.
-- 修正透過 WebDAV／雲端硬碟同步時，已刪除的筆記本又被另一台裝置傳回來的問題。
-  - Fixed deleted notebooks being sent back by another device when syncing through WebDAV or a cloud drive.
+- 修正放大到很高倍率時，筆跡與紙張線條變模糊的問題，現在任何倍率都清晰。
+  - Fixed ink and paper lines turning blurry at high zoom. They now stay sharp at any magnification.
+- 修正錄音回放時，頁面上原有的筆跡會先消失、等到第一筆才一起出現的問題。
+  - Fixed recording playback hiding the ink already on the page until the first new stroke appeared.
+- 修正以 WebDAV 或雲端硬碟同步時，已刪除的筆記本又被另一台裝置傳回來，以及丟進垃圾桶的筆記本被較舊的雲端副本還原的問題。
+  - Fixed a notebook deleted on one device being sent back by another when syncing through WebDAV or a cloud drive, and a notebook put in the Trash being restored by an older cloud copy.
+- 修正匯入大型 PDF 時記憶體用量過高、橫式或尺寸不一的頁面比例不對，以及從分享選單匯入時檔名遺失的問題；清空垃圾桶與關閉超大筆記本也不再卡頓。
+  - Fixed large PDFs using too much memory on import, landscape and odd-sized pages coming in with the wrong proportions, and the file name being lost when importing from the share sheet. Emptying the Trash and closing very large notebooks no longer stall.
+- 修正在設定裡切換淺色／深色後，已經打開的視窗仍停在舊顏色的問題。
+  - Fixed windows that were already open staying in the old colours after switching between light and dark in Settings.
+- 修正用 Apple Pencil 連續快速寫兩筆被當成雙擊而突然縮放，以及雙指縮放後留在螢幕上的手指讓頁面滑走的問題。
+  - Fixed two quick Apple Pencil strokes being read as a double tap and suddenly zooming, and a finger left on the screen after a pinch making the page slide away.
+- 修正從螢幕邊緣滑動想翻頁時，卻變成返回上一層或打開側邊欄的問題。
+  - Fixed swiping from the screen edge to turn a page going back a level or opening the sidebar instead.
+- 修正手掌停放在螢幕上時，工具列吃掉點擊的問題。
+  - Fixed the toolbar swallowing taps while a palm rests on the screen.
+- 修正「關於」頁一個失效的 GitHub 連結。
+  - Fixed a dead GitHub link on the About page.
 
 ### 調整 / Changed
 - OneDrive 同步暫時移除，已選擇的使用者會改回「不同步」。
