@@ -8,27 +8,45 @@ Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.n
 版本號改為「年.月.流水號」。最低系統需求提高為 iOS / iPadOS 26.7.4。
 Version numbers now follow year.month.build. The minimum system requirement is iOS / iPadOS 26.7.4.
 
-### 新功能 / What's new
+### 新功能 / New features
 - 新增「支持楠楠筆記」：可選的單次贊助（飲料／點心／午餐三檔），不會解鎖任何功能。
   - New "Support NanNan Notes": an optional one-time tip (a drink, a snack or a lunch). It unlocks nothing.
-- 支援 iOS 27.3 的新版 Siri：可用語音新增、搜尋、開啟筆記並追加內容。
-  - Support for the new Siri in iOS 27.3: create, search and open notes, and append text, by voice.
+- 可移動的工具列：iPad 上可停靠在上、下、左、右；每支筆各自記住顏色與粗細，長按自動變直線或形狀。
+  - A movable toolbar: dock it to any edge on iPad; each pen remembers its colour and width, and holding a stroke snaps it to a line or shape.
+- 形狀工具與紙帶式計算機（可手寫算式）。
+  - A shape tool and a paper-tape calculator that takes handwritten sums.
+- 跨頁拖移：文字框、圖片、貼紙、便利貼、膠帶可直接拖到別頁。
+  - Drag across pages: text boxes, images, stickers, sticky notes and tape can be dragged onto another page.
+- 深色頁面：頁面變黑底、黑字顯示成白色，不改動你寫的內容。
+  - Dark pages: pages turn black and black ink shows as white; what you wrote is never changed.
+- 首頁小卡：「今日課表」、「今日行程」（讀取日曆，含加到 iOS 的 Google 日曆）或兩個都放，第一次使用的導覽會問你。
+  - Home cards: "Today's classes", "Today's events" (read from your calendar, including Google Calendar added to iOS), or both; the first-run tour asks which you want.
+- 裝置端小模型（選用）：下載後沒有網路也能在裝置上問答。
+  - An on-device small model (optional): once downloaded it answers with no connection.
+- 資料夾外觀更像真的資料夾，「最愛」可收藏資料夾與頁面；設定頁改為左右兩欄。
+  - Folders look like real folders and Favourites can hold folders and pages; Settings is now two columns.
+- 暱稱與在其他裝置寫下的筆跡透過 iCloud 同步並即時顯示。
+  - Your nickname and ink written on another device sync through iCloud and appear right away.
+- 支援 iOS 27.3 的新版 Siri：可用語音新增、搜尋、開啟筆記並追加內容；上鎖與垃圾桶的筆記不會提供，讀取內容需解鎖裝置，可在「設定 → 一般 → Siri」關閉。
+  - Support for the new Siri in iOS 27.3: create, search and open notes, and append text, by voice. Locked notes and the Trash are never offered, the device must be unlocked, and you can turn it off in Settings → General → Siri.
 - 支援 iPhone Duo 版面。
   - Layouts for iPhone Duo.
-- 設定頁改版。
-  - A refreshed Settings page.
 - 80 款外觀主題、75 款 App 圖示（貓與筆）、840 張手繪貼紙（28 組）。
   - 80 themes, 75 app icons (cats and pens) and 840 hand-drawn stickers (28 packs).
 - 近 300 款紙張範本，新增「範本庫」與 36 款季節插畫範本。
   - Nearly 300 paper templates, a new Template Library and 36 illustrated seasonal templates.
 
-### 修正 / Fixes
+### 已修復的問題 / Fixed issues
 - 修正放大到很高倍率時筆跡與紙張線條變模糊的問題。
   - Fixed ink and paper lines turning blurry at high zoom.
 - 修正錄音回放時，頁面上原有的筆跡會先消失的問題。
   - Fixed recording playback hiding the ink already on the page.
-- 修正透過 WebDAV／雲端硬碟同步時，已刪除的筆記本又被還原的問題。
-  - Fixed deleted notebooks coming back when syncing through WebDAV / a cloud drive.
+- 修正透過 WebDAV／雲端硬碟同步時，已刪除的筆記本又被另一台裝置傳回來的問題。
+  - Fixed deleted notebooks being sent back by another device when syncing through WebDAV or a cloud drive.
+
+### 調整 / Changed
+- OneDrive 同步暫時移除，已選擇的使用者會改回「不同步」。
+  - OneDrive sync is paused for now; anyone who had picked it is switched back to "No sync".
 
 ## 1.3 — 2026-12-08
 
