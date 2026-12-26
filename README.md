@@ -54,31 +54,37 @@ iPhone 或 iPad（含 iPhone Duo 版面），**iOS / iPadOS 26.7.4 以上**（26
 
 > 仍在 iOS / iPadOS 18 的裝置可繼續使用 1.3，不會受影響；1.3 是最後一個支援 iOS 18 的版本。詳見[官方網站](https://notes.nannancat.tw)。
 
+## 操作影片
+
+<p align="center">
+  <a href="https://github.com/jundazhu2007/nannancat-notes/raw/main/assets/preview.mp4"><img src="assets/preview.gif" width="560" alt="楠楠筆記操作預覽（點擊觀看完整影片）" /></a>
+</p>
+
+<p align="center"><sub>30 秒看完重點：可移動工具列、深色頁面、紙帶計算機、課表與主題。<a href="https://github.com/jundazhu2007/nannancat-notes/raw/main/assets/preview.mp4">點這裡看完整影片（含背景音樂）</a>，或到<a href="https://notes.nannancat.tw">官方網站</a>觀看。</sub></p>
+
 ## 螢幕截圖
 
 ### iPad
 
 <p align="center">
-  <img src="assets/screenshot-ipad-home.jpg" width="49%" alt="iPad 首頁：今日課表與收藏筆記" />
-  <img src="assets/screenshot-ipad-editor.jpg" width="49%" alt="iPad 手寫編輯畫面" />
+  <img src="assets/screenshot-ipad-home.jpg" width="340" alt="iPad 首頁：今日課表與收藏筆記" />
+  <img src="assets/screenshot-ipad-editor.jpg" width="340" alt="iPad 手寫編輯畫面" />
 </p>
 <p align="center">
-  <img src="assets/screenshot-ipad-themes.jpg" width="49%" alt="iPad 外觀主題" />
-  <img src="assets/screenshot-ipad-schedule.jpg" width="49%" alt="iPad 我的課表" />
+  <img src="assets/screenshot-ipad-themes.jpg" width="340" alt="iPad 外觀主題" />
+  <img src="assets/screenshot-ipad-schedule.jpg" width="340" alt="iPad 我的課表" />
 </p>
 
 ### iPhone
 
 <p align="center">
-  <img src="assets/screenshot-iphone-home.jpg" width="46%" alt="iPhone 首頁" />
-  <img src="assets/screenshot-iphone-editor.jpg" width="46%" alt="iPhone 手寫編輯畫面" />
-</p>
-<p align="center">
-  <img src="assets/screenshot-iphone-themes.jpg" width="46%" alt="iPhone 外觀主題" />
-  <img src="assets/screenshot-iphone-schedule.jpg" width="46%" alt="iPhone 我的課表" />
+  <img src="assets/screenshot-iphone-home.jpg" width="160" alt="iPhone 首頁" />
+  <img src="assets/screenshot-iphone-editor.jpg" width="160" alt="iPhone 手寫編輯畫面" />
+  <img src="assets/screenshot-iphone-themes.jpg" width="160" alt="iPhone 外觀主題" />
+  <img src="assets/screenshot-iphone-schedule.jpg" width="160" alt="iPhone 我的課表" />
 </p>
 
-<sub>點圖片可放大。更多畫面與操作影片請看[官方網站](https://notes.nannancat.tw)。</sub>
+<sub>點圖片可放大。更多畫面請看[官方網站](https://notes.nannancat.tw)。</sub>
 
 ## 聯絡方式
 
