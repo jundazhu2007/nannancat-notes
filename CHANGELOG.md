@@ -5,48 +5,72 @@ Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.n
 
 ## 27.1.0
 
-版本號改為「年.月.流水號」風格的新編號，最低系統需求提高為 iOS / iPadOS 26.7.4。
-New version numbering, and the minimum system requirement is now iOS / iPadOS 26.7.4.
+最低系統需求為 iOS / iPadOS 26.7.4；版本號改為 27.1.0。
+The minimum system requirement is iOS / iPadOS 26.7.4; the version number is now 27.1.0.
 
 ### 新功能 / New features
-- 新增「支持楠楠筆記」：可選的單次贊助，不會解鎖任何功能。
-  - New "Support NanNan Notes": an optional one-time tip. It unlocks nothing.
+- 可移動的工具列：iPad 上可停靠在上、下、左、右，可自訂要顯示哪些工具與順序，不常用的收進「更多工具」。
+  - A movable toolbar: dock it to any edge on iPad, choose which tools to show and in what order, and keep the rest under More tools.
+- 每支筆各自記住顏色與粗細；螢光筆、畫筆、鉛筆更銳利；插入照片按鈕直接放在工具列。
+  - Each pen remembers its own colour and width; highlighters, brushes and pencils are sharper; the insert-photo button now sits on the toolbar.
+- 長按筆畫自動變成直線或形狀（靈敏度可調）；形狀工具讓圓、方、三角變整齊，還能縮放、旋轉與移動。
+  - Hold a stroke to snap it to a line or shape (sensitivity is adjustable); the shape tool tidies circles, squares and triangles and lets you scale, rotate and move them.
+- 紙帶式計算機：直接手寫算式，結果自動算出。
+  - A paper-tape calculator: write the sum by hand and the answer appears.
+- 深色頁面：頁面變黑底、黑字變白，只改畫面，不動你寫的內容。
+  - Dark pages: pages turn black and black ink shows as white. Only the display changes, never what you wrote.
+- 跨頁拖移：文字框、圖片、貼紙、便利貼、膠帶可以直接拖到別頁。
+  - Drag across pages: text boxes, images, stickers, sticky notes and tape can be dragged straight onto another page.
+- 圖片可從「檔案」或網址插入，圖片集的 GIF 會動；文字框可切換成直書（縱書き）。
+  - Insert images from Files or a web address; GIFs in albums now play; text boxes can switch to vertical writing.
 - 無限大白板：白板可選「無限畫布」，縮放到 500%，也能隨時轉回固定大小。
   - Infinite whiteboard: choose an infinite canvas for whiteboards, zoom to 500%, and convert back to a fixed size any time.
-- 190 多款外觀主題（手繪風景與貓咪）、250 多款 App 圖示（含淺色、深色與染色版，可跟隨主題），新增台大、日本、韓國、美國地標主題。
-  - 190+ themes (hand-illustrated scenes and cats) and 250+ app icons with light, dark and tinted looks that can follow your theme, plus new National Taiwan University, Japan, Korea and USA landmark themes.
-- 1 萬張手繪貼紙、近 5,000 款紙張範本（含 300 款插畫範本），並有「範本庫」。
-  - 10,000 hand-drawn stickers and nearly 5,000 paper templates (300 of them illustrated), plus a Template Library.
-- 首頁改版：今日課表、今日行程、本月行事曆小卡，番茄鐘搬到首頁；側邊欄可自訂；新增「行事曆」頁面，可新增、修改行程。
-  - A redesigned Home: Today's classes, Today's events and a Month calendar card, with the Pomodoro timer on Home; a customisable sidebar; and a Calendar page where you can add and edit events.
-- 「我的課表」：支援臺大、北醫等多所學校的節次與常用教室，可跨校選課、設定寒暑假；國立臺灣大學（NTU）同學可連結 NTU Bike Notify 同步課表。
-  - My Timetable: period schedules and common rooms for NTU, Taipei Medical University and more schools, cross-school courses and holiday breaks; National Taiwan University students can link the timetable with NTU Bike Notify.
-- 鎖定畫面與主畫面小工具重做：本月日曆、今天有課、快速新增筆記。
-  - Rebuilt Lock Screen and Home Screen widgets: Month calendar, Today's classes and Quick new notebook.
-- 可移動的工具列：iPad 上可停靠在上、下、左、右；每支筆各自記住顏色與粗細，長按自動變直線或形狀。
-  - A movable toolbar: dock it to any edge on iPad; each pen remembers its colour and width, and holding a stroke snaps it to a line or shape.
-- 形狀工具與紙帶式計算機（可手寫算式）。
-  - A shape tool and a paper-tape calculator that takes handwritten sums.
-- 深色頁面：頁面變黑底、黑字顯示成白色，不改動你寫的內容。
-  - Dark pages: pages turn black and black ink shows as white; what you wrote is never changed.
-- 跨頁拖移：文字框、圖片、貼紙、便利貼、膠帶可直接拖到別頁；分頁群組與版本記錄。
-  - Drag across pages: text boxes, images, stickers, sticky notes and tape can be dragged onto another page; tab groups and version history.
-- 圖片可從「檔案」或網址插入，圖片集支援 GIF 動畫；筆記可匯出成 PDF、JPEG、PNG，也能一次匯出全部成 ZIP。
-  - Insert images from Files or a web address; albums play GIF animations; export notes as PDF, JPEG or PNG, or everything as one ZIP.
-- PowerPoint 匯入重寫，簡報可直接標註；Word、Excel 也能匯入。
-  - PowerPoint import rebuilt so slides can be annotated directly; Word and Excel files import too.
-- 備份：iCloud、Google 雲端硬碟、WebDAV 可任意組合；筆記本可單獨上鎖。
-  - Back up to iCloud, Google Drive and WebDAV in any combination; lock a single notebook.
-- 在地化：日本和曆與直式文字、各地區節日；介面支援 24 種語言。
-  - Localisation: Japanese era years and vertical text, regional holidays; the interface is available in 24 languages.
+- 分頁群組（像 Chrome）、筆記資訊與版本記錄（可復原為副本，不會覆蓋現在這本）。
+  - Tab groups (like Chrome), plus note info and version history; restoring makes a copy and never overwrites the current notebook.
+- 筆記本長按選單新增改名、複製一份、傳送與匯出、回報問題；多選可一次加入最愛。
+  - The notebook long-press menu gains Rename, Duplicate, Send & export and Report a problem; multi-select can add several to Favourites at once.
+- 可單獨為某一本筆記本上鎖；安全鎖可選「密碼＋Face ID／Touch ID」、「只用生物辨識」或「只用密碼」。
+  - Lock a single notebook; choose password plus Face ID / Touch ID, biometrics only, or password only.
+- 錄音：新增音質選項（省空間／標準／高音質／無損）；回放時筆跡跟著聲音一筆一筆寫出來。
+  - Recording: new quality options (compact, standard, high, lossless), and playback now writes each stroke out along with the audio.
+- PowerPoint 匯入重寫，圖片、文字與背景都保留，可選擇轉成 PDF 或保留可編輯；Word、Excel 也能匯入。
+  - PowerPoint import rebuilt: pictures, text and backgrounds are kept, and you can convert to PDF or keep it editable. Word and Excel files import too.
+- 匯出：每頁 JPEG／PNG、PDF 保留向量與原始 PDF 頁面；設定裡可一次匯出全部筆記成 ZIP（楠楠筆記檔、PDF、照片、Markdown、錄音任意組合）。
+  - Export each page as JPEG or PNG; PDFs keep vector quality and original PDF pages. One tap in Settings exports every note as a ZIP (any mix of NanNan files, PDF, images, Markdown and audio).
+- 備份：iCloud、Google 雲端硬碟、WebDAV 可任意組合，並可選備份內容（楠楠筆記檔／PDF／Markdown／錄音）。
+  - Backups: use iCloud, Google Drive and WebDAV in any combination, and choose what to back up (NanNan files, PDF, Markdown, audio).
+- 全新首頁：「今日課表」、「今日行程」、「本月行事曆」、倒數日、番茄鐘、快速新增等小卡，每張可選小／中／大並自由排序。
+  - A brand-new Home: cards for Today's classes, Today's events, Month calendar, Countdown, Pomodoro and Quick new, each in small, medium or large and freely reordered.
+- 新增「行事曆」頁面：可新增、修改行程，顯示台灣、日本、韓國、美國的國定假日，以及農曆、六曜與日本和暦。
+  - A new Calendar page: add and edit events, see public holidays for Taiwan, Japan, Korea and the USA, plus lunar dates, rokuyō and Japanese era years.
+- 可自訂側邊欄（顯示哪些項目與順序）、地區設定（台灣／日本／韓國／美國）；倒數日小卡內建各國考試名稱建議。
+  - Customise the sidebar (what shows and in what order), pick your region (Taiwan, Japan, Korea or USA), and use countdown cards with exam-name suggestions for each region.
+- 番茄鐘搬到首頁，全螢幕計時改版；鎖定畫面與動態島的即時動態有暫停／結束按鈕，並跟著主題與貓咪。
+  - The Pomodoro timer moves to Home with a redesigned full-screen view; its Live Activity on the Lock Screen and Dynamic Island has Pause and End buttons and follows your theme and cat.
+- 「我的課表」改版：週課表跟著主題、同一門課同一顏色、放假時間（寒暑假）、節次表；上課前的即時動態與整週課表的即時動態（選用）。
+  - My Timetable reworked: the week view follows your theme, same-colour-per-course, holiday breaks, period schedules, and optional Live Activities before class and for the whole week.
+- 支援 19 所學校的節次與常用教室（國立臺灣大學、臺北醫學大學、政治大學、成功大學、清華大學、陽明交通大學等），可跨校選課。
+  - Period schedules and common rooms for 19 schools (National Taiwan University, Taipei Medical University, National Chengchi University, National Cheng Kung University, National Tsing Hua University, National Yang Ming Chiao Tung University and more), with cross-school courses.
+- 國立臺灣大學同學可與 NTU Bike Notify 連結課表（也能一次性匯入）。
+  - National Taiwan University students can link the timetable with NTU Bike Notify, or import it once.
+- 小工具大改版：課表、筆記、番茄鐘、快速動作、倒數日、本月日曆；多種尺寸與鎖定畫面版，可跟隨 App 主題。
+  - Widgets rebuilt: Timetable, Notes, Pomodoro, Quick actions, Countdown and Month calendar, in several sizes and Lock Screen versions, following your app theme.
+- 190 多款外觀主題（全是手繪風景與貓咪），含台大地標與台灣、日本、韓國、美國地標主題；主題頁有分類，日期橫幅跟著主題。
+  - 190+ themes (all hand-illustrated scenes and cats), including National Taiwan University landmarks and Taiwan, Japan, Korea and USA landmark themes; the theme page has categories and the banners follow your theme.
+- 250 多款 App 圖示（含淺色、深色與染色版），可跟隨主題，也能不套用主題直接挑；資料夾外觀更像真的資料夾，可自訂樣式，「最愛」可收藏資料夾與頁面。
+  - 250+ app icons with light, dark and tinted looks that can follow your theme or be picked on their own; folders look like real folders with their own styles, and Favourites can hold folders and pages.
+- 1 萬張手繪貼紙、近 5,000 款紙張範本（含 300 款插畫範本、日本／韓國／美國的在地範本），並有「範本庫」可以慢慢逛。
+  - 10,000 hand-drawn stickers and nearly 5,000 paper templates (300 illustrated, plus local templates for Japan, Korea and the USA), with a Template Library to browse.
+- 介面支援 24 種語言；支援 iPhone Duo 版面，iPhone 的版面全面重新調整。
+  - The interface is available in 24 languages; layouts for iPhone Duo, and the iPhone layout reworked throughout.
+- 支援 iOS 27.3 的 Siri：可請 Siri 查詢、開啟、新增筆記或追加內容（上鎖與垃圾桶的筆記不會提供，可在設定關閉）。
+  - Works with the iOS 27.3 Siri: look up, open and create notes or add text (locked notes and the Trash are never offered; it can be turned off in Settings).
 - 裝置端小模型（選用）：下載後沒有網路也能在裝置上問答。
-  - An on-device small model (optional): once downloaded it answers with no connection.
-- 支援 iOS 27.3 的新版 Siri：可用語音新增、搜尋、開啟筆記並追加內容；上鎖與垃圾桶的筆記不會提供，讀取內容需解鎖裝置，可在「設定 → 一般 → Siri」關閉。
-  - Support for the new Siri in iOS 27.3: create, search and open notes, and append text, by voice. Locked notes and the Trash are never offered, the device must be unlocked, and you can turn it off in Settings → General → Siri.
-- 資料夾外觀更像真的資料夾，「最愛」可收藏資料夾與頁面；設定頁改為左右兩欄；暱稱與在其他裝置寫下的筆跡透過 iCloud 同步並即時顯示。
-  - Folders look like real folders and Favourites can hold folders and pages; Settings is now two columns; your nickname and ink written on another device sync through iCloud and appear right away.
-- 支援 iPhone Duo 版面，iPhone 版面全面重新調整。
-  - Layouts for iPhone Duo, and the iPhone layout has been reworked throughout.
+  - An on-device small model (optional): once downloaded, it answers with no connection.
+- 新增「支持楠楠筆記」：可選的單次贊助，App 對所有人完全免費，贊助不會解鎖任何東西。
+  - New "Support NanNan Notes": an optional one-time tip. The app stays completely free for everyone; tipping unlocks nothing.
+- 設定頁改為左右兩欄；暱稱與別台裝置寫下的筆跡透過 iCloud 同步並即時顯示；首頁新增省電模式按鈕、頁面切換加入滑動轉場；首次導覽重新設計。
+  - Settings is now two columns; your nickname and ink written on other devices sync through iCloud and appear right away; Home gains a battery-saver button, page changes slide, and the first-run tour is redesigned.
 
 ### 已修復的問題 / Fixed issues
 - 修正放大到很高倍率時，筆跡與紙張線條變模糊的問題，現在任何倍率都清晰。
@@ -57,8 +81,10 @@ New version numbering, and the minimum system requirement is now iOS / iPadOS 26
   - Fixed a notebook deleted on one device being sent back by another when syncing through WebDAV or a cloud drive, and a notebook put in the Trash being restored by an older cloud copy.
 - 修正匯入大型 PDF 時記憶體用量過高、橫式或尺寸不一的頁面比例不對，以及從分享選單匯入時檔名遺失的問題；清空垃圾桶與關閉超大筆記本也不再卡頓。
   - Fixed large PDFs using too much memory on import, landscape and odd-sized pages coming in with the wrong proportions, and the file name being lost when importing from the share sheet. Emptying the Trash and closing very large notebooks no longer stall.
-- 修正簡報與各種工具下，頁面偶爾卡住、滑不動或縮放卡頓的問題。
-  - Fixed pages occasionally freezing, refusing to scroll or zooming sluggishly in presentations and with various tools.
+- 修正文字工具與雷射筆模式下無法用單指滑動、雙指縮放的問題；現在所有工具的滑動與縮放都正常。
+  - Fixed the Text tool and the laser pointer blocking one-finger scrolling and two-finger zoom; scrolling and zooming now work with every tool.
+- 修正手指壓平時（接觸面積較大）被誤當成手掌而不理的問題。
+  - Fixed a flat finger with a larger contact area being mistaken for a palm and ignored.
 - 修正在設定裡切換淺色／深色後，已經打開的視窗仍停在舊顏色的問題。
   - Fixed windows that were already open staying in the old colours after switching between light and dark in Settings.
 - 修正用 Apple Pencil 連續快速寫兩筆被當成雙擊而突然縮放，以及雙指縮放後留在螢幕上的手指讓頁面滑走的問題。
@@ -67,12 +93,16 @@ New version numbering, and the minimum system requirement is now iOS / iPadOS 26
   - Fixed swiping from the screen edge to turn a page going back a level or opening the sidebar instead.
 - 修正手掌停放在螢幕上時，工具列吃掉點擊的問題。
   - Fixed the toolbar swallowing taps while a palm rests on the screen.
+- 修正 iPad 設定頁在直向時，選了分類後左邊的分類列收起來、又沒有按鈕可以叫回來的問題。
+  - Fixed the iPad Settings page hiding its category list in portrait after you pick a category, with no button to bring it back.
+- 修正匯出 PDF／圖片時，多行文字框的位置與字型和編輯畫面不一致的問題。
+  - Fixed multi-line text boxes appearing in a different position and font in exported PDFs and images than on screen.
 - 修正「關於」頁一個失效的 GitHub 連結。
   - Fixed a dead GitHub link on the About page.
 
 ### 調整 / Changed
-- OneDrive 同步暫時移除，已選擇的使用者會改回「不同步」。
-  - OneDrive sync is paused for now; anyone who had picked it is switched back to "No sync".
+- 系統需求提高為 iOS / iPadOS 26.7.4 以上；OneDrive 同步暫時移除，已選擇的使用者會改回「不同步」。
+  - The minimum requirement is now iOS / iPadOS 26.7.4; OneDrive sync is paused for now, and anyone who had picked it is switched back to "No sync".
 
 ## 1.3 — 2026-12-08
 
