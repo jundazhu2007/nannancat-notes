@@ -61,8 +61,8 @@ The minimum system requirement is iOS / iPadOS 26.7.4; the version number is now
   - 250+ app icons with light, dark and tinted looks that can follow your theme or be picked on their own; folders look like real folders with their own styles, and Favourites can hold folders and pages.
 - 1 萬張手繪貼紙、近 5,000 款紙張範本（含 300 款插畫範本、日本／韓國／美國的在地範本），並有「範本庫」可以慢慢逛。
   - 10,000 hand-drawn stickers and nearly 5,000 paper templates (300 illustrated, plus local templates for Japan, Korea and the USA), with a Template Library to browse.
-- 介面支援 24 種語言；支援 iPhone Duo 版面，iPhone 的版面全面重新調整。
-  - The interface is available in 24 languages; layouts for iPhone Duo, and the iPhone layout reworked throughout.
+- 新增 20 種介面語言（共 24 種）：簡體中文、西班牙文、德文、法文、義大利文、荷蘭文、葡萄牙文、俄文、烏克蘭文、土耳其文、阿拉伯文、希伯來文、泰文、越南文、印尼文、馬來文、菲律賓文、丹麥文、瑞典文、芬蘭文；另支援 iPhone Duo 版面，iPhone 的版面全面重新調整。
+  - 20 new interface languages (24 in total): Simplified Chinese, Spanish, German, French, Italian, Dutch, Portuguese, Russian, Ukrainian, Turkish, Arabic, Hebrew, Thai, Vietnamese, Indonesian, Malay, Filipino, Danish, Swedish and Finnish; plus iPhone Duo layouts, and the iPhone layout reworked throughout.
 - 支援 iOS 27.3 的 Siri：可請 Siri 查詢、開啟、新增筆記或追加內容（上鎖與垃圾桶的筆記不會提供，可在設定關閉）。
   - Works with the iOS 27.3 Siri: look up, open and create notes or add text (locked notes and the Trash are never offered; it can be turned off in Settings).
 - 裝置端小模型（選用）：下載後沒有網路也能在裝置上問答。
