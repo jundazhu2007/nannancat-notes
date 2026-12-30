@@ -5,8 +5,8 @@ Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.n
 
 ## 27.1.0
 
-版本號改為「年.月.流水號」風格的新編號，最低系統需求提高為 iOS / iPadOS 26.7.5。
-New version numbering, and the minimum system requirement is now iOS / iPadOS 26.7.5.
+版本號改為「年.月.流水號」風格的新編號，最低系統需求提高為 iOS / iPadOS 26.7.4。
+New version numbering, and the minimum system requirement is now iOS / iPadOS 26.7.4.
 
 ### 新功能 / New features
 - 新增「支持楠楠筆記」：可選的單次贊助，不會解鎖任何功能。

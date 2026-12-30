@@ -51,7 +51,7 @@
 
 ## 系統需求
 
-iPhone 或 iPad（含 iPhone Duo 版面），**iOS / iPadOS 26.7.5 以上**（27.1.0 起）。
+iPhone 或 iPad（含 iPhone Duo 版面），**iOS / iPadOS 26.7.4 以上**（27.1.0 起）。
 
 > 仍在 iOS / iPadOS 18 的裝置可繼續使用 1.3，不會受影響；1.3 是最後一個支援 iOS 18 的版本。詳見[官方網站](https://notes.nannancat.tw)。
 
