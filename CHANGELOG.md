@@ -3,38 +3,50 @@
 完整四語版本請見官方網站 [更新日誌](https://notes.nannancat.tw/changelog)。
 Full changelog in four languages: [notes.nannancat.tw/changelog](https://notes.nannancat.tw/changelog).
 
-## 26.12.1
+## 27.1.0
 
-版本號改為「年.月.流水號」。最低系統需求提高為 iOS / iPadOS 26.7.4。
-Version numbers now follow year.month.build. The minimum system requirement is iOS / iPadOS 26.7.4.
+版本號改為「年.月.流水號」風格的新編號，最低系統需求提高為 iOS / iPadOS 26.7.4。
+New version numbering, and the minimum system requirement is now iOS / iPadOS 26.7.4.
 
 ### 新功能 / New features
-- 新增「支持楠楠筆記」：可選的單次贊助（飲料／點心／午餐三檔），不會解鎖任何功能。
-  - New "Support NanNan Notes": an optional one-time tip (a drink, a snack or a lunch). It unlocks nothing.
+- 新增「支持楠楠筆記」：可選的單次贊助，不會解鎖任何功能。
+  - New "Support NanNan Notes": an optional one-time tip. It unlocks nothing.
+- 無限大白板：白板可選「無限畫布」，縮放到 500%，也能隨時轉回固定大小。
+  - Infinite whiteboard: choose an infinite canvas for whiteboards, zoom to 500%, and convert back to a fixed size any time.
+- 190 多款外觀主題（手繪風景與貓咪）、250 多款 App 圖示（含淺色、深色與染色版，可跟隨主題），新增台大、日本、韓國、美國地標主題。
+  - 190+ themes (hand-illustrated scenes and cats) and 250+ app icons with light, dark and tinted looks that can follow your theme, plus new National Taiwan University, Japan, Korea and USA landmark themes.
+- 1 萬張手繪貼紙、近 5,000 款紙張範本（含 300 款插畫範本），並有「範本庫」。
+  - 10,000 hand-drawn stickers and nearly 5,000 paper templates (300 of them illustrated), plus a Template Library.
+- 首頁改版：今日課表、今日行程、本月行事曆小卡，番茄鐘搬到首頁；側邊欄可自訂；新增「行事曆」頁面，可新增、修改行程。
+  - A redesigned Home: Today's classes, Today's events and a Month calendar card, with the Pomodoro timer on Home; a customisable sidebar; and a Calendar page where you can add and edit events.
+- 「我的課表」：支援臺大、北醫等多所學校的節次與常用教室，可跨校選課、設定寒暑假；國立臺灣大學（NTU）同學可連結 NTU Bike Notify 同步課表。
+  - My Timetable: period schedules and common rooms for NTU, Taipei Medical University and more schools, cross-school courses and holiday breaks; National Taiwan University students can link the timetable with NTU Bike Notify.
+- 鎖定畫面與主畫面小工具重做：本月日曆、今天有課、快速新增筆記。
+  - Rebuilt Lock Screen and Home Screen widgets: Month calendar, Today's classes and Quick new notebook.
 - 可移動的工具列：iPad 上可停靠在上、下、左、右；每支筆各自記住顏色與粗細，長按自動變直線或形狀。
   - A movable toolbar: dock it to any edge on iPad; each pen remembers its colour and width, and holding a stroke snaps it to a line or shape.
 - 形狀工具與紙帶式計算機（可手寫算式）。
   - A shape tool and a paper-tape calculator that takes handwritten sums.
-- 跨頁拖移：文字框、圖片、貼紙、便利貼、膠帶可直接拖到別頁。
-  - Drag across pages: text boxes, images, stickers, sticky notes and tape can be dragged onto another page.
 - 深色頁面：頁面變黑底、黑字顯示成白色，不改動你寫的內容。
   - Dark pages: pages turn black and black ink shows as white; what you wrote is never changed.
-- 首頁小卡：「今日課表」、「今日行程」（讀取日曆，含加到 iOS 的 Google 日曆）或兩個都放，第一次使用的導覽會問你。
-  - Home cards: "Today's classes", "Today's events" (read from your calendar, including Google Calendar added to iOS), or both; the first-run tour asks which you want.
+- 跨頁拖移：文字框、圖片、貼紙、便利貼、膠帶可直接拖到別頁；分頁群組與版本記錄。
+  - Drag across pages: text boxes, images, stickers, sticky notes and tape can be dragged onto another page; tab groups and version history.
+- 圖片可從「檔案」或網址插入，圖片集支援 GIF 動畫；筆記可匯出成 PDF、JPEG、PNG，也能一次匯出全部成 ZIP。
+  - Insert images from Files or a web address; albums play GIF animations; export notes as PDF, JPEG or PNG, or everything as one ZIP.
+- PowerPoint 匯入重寫，簡報可直接標註；Word、Excel 也能匯入。
+  - PowerPoint import rebuilt so slides can be annotated directly; Word and Excel files import too.
+- 備份：iCloud、Google 雲端硬碟、WebDAV 可任意組合；筆記本可單獨上鎖。
+  - Back up to iCloud, Google Drive and WebDAV in any combination; lock a single notebook.
+- 在地化：日本和曆與直式文字、各地區節日；介面支援 24 種語言。
+  - Localisation: Japanese era years and vertical text, regional holidays; the interface is available in 24 languages.
 - 裝置端小模型（選用）：下載後沒有網路也能在裝置上問答。
   - An on-device small model (optional): once downloaded it answers with no connection.
-- 資料夾外觀更像真的資料夾，「最愛」可收藏資料夾與頁面；設定頁改為左右兩欄。
-  - Folders look like real folders and Favourites can hold folders and pages; Settings is now two columns.
-- 暱稱與在其他裝置寫下的筆跡透過 iCloud 同步並即時顯示。
-  - Your nickname and ink written on another device sync through iCloud and appear right away.
 - 支援 iOS 27.3 的新版 Siri：可用語音新增、搜尋、開啟筆記並追加內容；上鎖與垃圾桶的筆記不會提供，讀取內容需解鎖裝置，可在「設定 → 一般 → Siri」關閉。
   - Support for the new Siri in iOS 27.3: create, search and open notes, and append text, by voice. Locked notes and the Trash are never offered, the device must be unlocked, and you can turn it off in Settings → General → Siri.
-- 支援 iPhone Duo 版面。
-  - Layouts for iPhone Duo.
-- 80 款外觀主題、75 款 App 圖示（貓與筆）、840 張手繪貼紙（28 組）。
-  - 80 themes, 75 app icons (cats and pens) and 840 hand-drawn stickers (28 packs).
-- 近 300 款紙張範本，新增「範本庫」與 36 款季節插畫範本。
-  - Nearly 300 paper templates, a new Template Library and 36 illustrated seasonal templates.
+- 資料夾外觀更像真的資料夾，「最愛」可收藏資料夾與頁面；設定頁改為左右兩欄；暱稱與在其他裝置寫下的筆跡透過 iCloud 同步並即時顯示。
+  - Folders look like real folders and Favourites can hold folders and pages; Settings is now two columns; your nickname and ink written on another device sync through iCloud and appear right away.
+- 支援 iPhone Duo 版面，iPhone 版面全面重新調整。
+  - Layouts for iPhone Duo, and the iPhone layout has been reworked throughout.
 
 ### 已修復的問題 / Fixed issues
 - 修正放大到很高倍率時，筆跡與紙張線條變模糊的問題，現在任何倍率都清晰。
@@ -45,6 +57,8 @@ Version numbers now follow year.month.build. The minimum system requirement is i
   - Fixed a notebook deleted on one device being sent back by another when syncing through WebDAV or a cloud drive, and a notebook put in the Trash being restored by an older cloud copy.
 - 修正匯入大型 PDF 時記憶體用量過高、橫式或尺寸不一的頁面比例不對，以及從分享選單匯入時檔名遺失的問題；清空垃圾桶與關閉超大筆記本也不再卡頓。
   - Fixed large PDFs using too much memory on import, landscape and odd-sized pages coming in with the wrong proportions, and the file name being lost when importing from the share sheet. Emptying the Trash and closing very large notebooks no longer stall.
+- 修正簡報與各種工具下，頁面偶爾卡住、滑不動或縮放卡頓的問題。
+  - Fixed pages occasionally freezing, refusing to scroll or zooming sluggishly in presentations and with various tools.
 - 修正在設定裡切換淺色／深色後，已經打開的視窗仍停在舊顏色的問題。
   - Fixed windows that were already open staying in the old colours after switching between light and dark in Settings.
 - 修正用 Apple Pencil 連續快速寫兩筆被當成雙擊而突然縮放，以及雙指縮放後留在螢幕上的手指讓頁面滑走的問題。
